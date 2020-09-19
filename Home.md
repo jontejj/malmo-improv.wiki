@@ -5,4 +5,4 @@ mvn package appengine:devserver
 
 To deploy to google app engine from your local machine:
 
-`mvn clean package appengine:update`
+`gcloud app deploy src/main/webapp/WEB-INF/appengine-web.xml`
