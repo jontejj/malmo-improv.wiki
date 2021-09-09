@@ -5,4 +5,4 @@ mvn package appengine:devserver
 
 To deploy to google app engine from your local machine:
 
-`mvn package appengine:deploy`
+`mvn com.google.cloud.tools:appengine-maven-plugin:deploy`
